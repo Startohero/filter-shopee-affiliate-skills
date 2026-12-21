@@ -1,5 +1,14 @@
 # Filter Shopee Affiliate Skills — KOC/KOL Booking TikTok & Shopee, UGC Winning Format to Spark Ads
 
+![Filter Shopee Affiliate Skills Luxury Cover](banners-luxury/00-cover-luxury.png)
+
+![Pain Point Mining](banners-luxury/01-pain-point-mining.png)
+![Segment Filtering](banners-luxury/02-segment-filtering.png)
+![200 KOC Per Day](banners-luxury/03-200-koc-per-day.png)
+![DM1 DM2 Pitch](banners-luxury/04-dm1-dm2-pitch.png)
+![Pricing Access](banners-luxury/05-pricing-access.png)
+
+
 **Don't book expensive KOLs to guess. Test the format cheap, replicate it with nano/micro UGC, then put ad money only behind videos that already won organically.**
 
 A Celina Verified agent skill for TikTok Shop + Shopee sellers: pain-mining from comments → high-volume format testing → creator scoring & booking → UGC replication factory → conversion funnel → Spark Ads / Shopee Ads scale gate → creator CRM flywheel.
