@@ -1,12 +1,12 @@
 # Filter Shopee Affiliate Skills — KOC/KOL Booking TikTok & Shopee, UGC Winning Format to Spark Ads
 
-![Filter Shopee Affiliate Skills Luxury Cover](banners-luxury/00-cover-luxury.png)
+![Filter Shopee Affiliate Skills Luxury Cover](banners-luxury/00-cover-luxury.jpg)
 
-![Pain Point Mining](banners-luxury/01-pain-point-mining.png)
-![Segment Filtering](banners-luxury/02-segment-filtering.png)
-![200 KOC Per Day](banners-luxury/03-200-koc-per-day.png)
-![DM1 DM2 Pitch](banners-luxury/04-dm1-dm2-pitch.png)
-![Pricing Access](banners-luxury/05-pricing-access.png)
+![Pain Point Mining](banners-luxury/01-pain-point-mining.jpg)
+![Segment Filtering](banners-luxury/02-segment-filtering.jpg)
+![200 KOC Per Day](banners-luxury/03-200-koc-per-day.jpg)
+![DM1 DM2 Pitch](banners-luxury/04-dm1-dm2-pitch.jpg)
+![Pricing Access](banners-luxury/05-pricing-access.jpg)
 
 
 **Don't book expensive KOLs to guess. Test the format cheap, replicate it with nano/micro UGC, then put ad money only behind videos that already won organically.**
